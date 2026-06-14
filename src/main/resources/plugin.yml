@@ -1,0 +1,8 @@
+name: UnPlayerlist
+version: '${version}'
+
+main: org.turbojax.unplayerlist.UnPlayerlist
+api-version: '1.21.11'
+
+depend:
+  - PlaceholderAPI
